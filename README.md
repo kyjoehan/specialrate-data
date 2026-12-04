@@ -13,8 +13,8 @@ Open, anonymized daily aggregates of Korean special-rate term deposits and insta
 1. Create a **public** repository named `specialrate-data`.
 2. Upload the files in this folder to the repository root.
 3. Settings → Pages → Source: **Deploy from a branch** → Branch: `main`, folder: `/ (root)` → Save.
-4. The page appears at `https://specialrate.github.io/specialrate-data/`.
-5. (Recommended) Cloudflare redirect: `special-rate.com/data/*` → `https://specialrate.github.io/specialrate-data/:splat` (301).
+4. The page appears at `https://kyjoehan.github.io/specialrate-data/`.
+5. (Recommended) Cloudflare redirect: `special-rate.com/data/*` → `https://kyjoehan.github.io/specialrate-data/:splat` (301).
    This keeps the canonical URL `https://special-rate.com/data/` working without touching the site build.
 
 ## Update
