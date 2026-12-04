@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="About SpecialRate — a free Korean dashboard for seniors and digital-vulnerable users that puts special-rate deposits and savings in one place. Open data with a permanent Zenodo DOI under CC BY 4.0.">
+<title>About — SpecialRate</title>
+<link rel="canonical" href="https://special-rate.com/data/about.html">
+<style>
+  :root{--bg:#0b1220;--panel:#121b2e;--line:#22304d;--fg:#e8eefc;--muted:#93a4c4;--accent:#b4473a;--ok:#2f9e6a}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif}
+  a{color:#9cc2ff}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{border-bottom:1px solid var(--line);background:rgba(11,18,32,.92);position:sticky;top:0;backdrop-filter:blur(6px)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px;color:var(--fg);text-decoration:none}
+  .mark{width:26px;height:26px;border-radius:7px;background:var(--accent);display:grid;place-items:center;font-size:13px;color:#fff}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:14px}
+  nav a:hover,nav a[aria-current]{color:var(--fg)}
+  .hero{padding:56px 0 28px}
+  h1{font-size:34px;line-height:1.25;margin:0 0 14px}
+  .lead{font-size:18px;color:var(--muted);max-width:780px;margin:0}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .badge{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;color:var(--muted)}
+  .badge b{color:var(--fg);font-weight:600}
+  section{padding:26px 0;border-top:1px solid var(--line)}
+  h2{font-size:21px;margin:0 0 14px}
+  p{margin:0 0 12px}
+  ul{margin:0 0 12px;padding-left:20px}
+  li{margin:4px 0}
+  .cite{background:#0e1728;border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;white-space:pre-wrap;color:#cfe0ff}
+  .note{color:var(--muted);font-size:13px}
+  .bottom-doi{border-top:1px solid var(--line);margin-top:26px;padding:18px 0 34px;color:#9fb0cc;font-size:13px;text-align:center}
+  .bottom-doi a{color:#cfe0ff}
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
+  @media (max-width:640px){h1{font-size:27px}nav a{margin-left:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="/"><span class="mark">유</span>SpecialRate</a>
+  <nav><a href="/">Korean dashboard</a><a href="/data/">Dataset</a><a href="about.html" aria-current="page">About</a><a href="mailto:data@special-rate.com">Contact</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="hero">
+    <h1>About SpecialRate</h1>
+    <p class="lead">SpecialRate (special-rate.com) is a free Korean dashboard that puts special-rate and high-rate term deposits and installment savings from banks and second-tier institutions in one place — built first for seniors and people who find digital finance hard to navigate.</p>
+    <div class="badges">
+      <span class="badge">Open data <b>Zenodo DOI · CC BY 4.0</b></span>
+      <span class="badge">Collection <b>6× / day (KST)</b></span>
+      <span class="badge">Coverage <b>Banks + 5 second-tier groups</b></span>
+    </div>
+  </div>
+
+  <section>
+    <h2>Why we built it</h2>
+    <p>Special-rate products are advertised in many different places, in different formats, and often behind small print. For older users and people who are not comfortable online, comparing them is slow and error-prone.</p>
+    <p>We built SpecialRate so that anyone can see the current special rates in one screen: no login, large type, and a clear note that the advertised rate is the base rate plus the maximum preferential rate.</p>
+  </section>
+
+  <section>
+    <h2>What the dashboard shows</h2>
+    <ul>
+      <li>Special/high-rate <b>term deposits</b> and <b>installment savings</b> from commercial banks and five second-tier groups: Saemaul Geumgo, unit Nonghyup, Shinhyup, Suhyup and Sanlim.</li>
+      <li>Collection six times a day (00/04/08/12/16/20 KST) from official institution and branch disclosures.</li>
+      <li>Total annual rate and term in a single, comparable view — with the base and preferential conditions shown separately.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Open data: Zenodo DOI · CC BY 4.0</h2>
+    <p>Alongside the dashboard, we publish a daily <b>anonymized aggregate</b> dataset: counts and mean rates by institution group, product type, term and 0.1%-point rate bucket. It contains no institution names, product names, URLs or personal data, and cells with fewer than three products are suppressed (k = 3).</p>
+    <p>The dataset is permanently archived on <b>Zenodo</b> with a citable <b>DOI</b> and released under <b>CC BY 4.0</b>:</p>
+    <div class="cite">SpecialRate (2026). SpecialRate — Korean special-rate deposit &amp; savings aggregates (daily, anonymized), v1.0.0 [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24810212</div>
+    <p class="note" style="margin-top:10px">Version 1.0.0 covers 2026-11-25 → 2026-12-04 (10 collection days). A rolling 30-day window is planned from 2026-12-25. Reuse is permitted, including commercial use, with attribution.</p>
+  </section>
+
+  <section>
+    <h2>How we keep it honest</h2>
+    <ul>
+      <li>Every batch is checked; incomplete collections are retried and, if still incomplete, the previous valid snapshot is kept instead of publishing bad data.</li>
+      <li>Coverage and version are stated explicitly — we do not describe a 10-day snapshot as 30 days.</li>
+      <li>The public files carry checksums, and the DOI resolves independently through DataCite, so anyone can verify what was released.</li>
+      <li>A DOI proves the dataset exists, its version and its license. It is not an endorsement by Zenodo, CERN or DataCite, and it does not guarantee any individual institution&rsquo;s rate.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Important disclaimer</h2>
+    <p>Rates change frequently. Always confirm the final rate, term and preferential conditions on the institution&rsquo;s official page before acting. SpecialRate is an information service, not financial advice, and collection is partly automated, so errors are possible.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about the dashboard or the dataset: <a href="mailto:data@special-rate.com">data@special-rate.com</a></p>
+    <p class="note">Dataset landing page: <a href="https://special-rate.com/data/">special-rate.com/data/</a> · Korean dashboard: <a href="https://special-rate.com/">special-rate.com</a></p>
+  </section>
+
+  <p class="bottom-doi"><b>Zenodo DOI · CC BY 4.0</b> — <a href="https://doi.org/10.5281/zenodo.24810212">10.5281/zenodo.24810212</a></p>
+</main>
+<footer><div class="wrap">© 2026 SpecialRate · <a href="https://special-rate.com/">special-rate.com</a> · Aggregated from official public disclosures. No personal data.</div></footer>
+</body>
+</html>
