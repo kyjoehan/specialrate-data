@@ -7,7 +7,7 @@ Open, anonymized daily aggregates of Korean special-rate term deposits and insta
 - Schema: `DATA_DICTIONARY.md` · `datapackage.json`
 - Checksum & coverage: `dataset_stats.json`
 - Citation: `CITATION.cff` · License: `LICENSE` (CC BY 4.0)
-- Zenodo DOI: `10.5281/zenodo.24810212`
+- Zenodo DOI: `10.5281/zenodo.24810211`
 
 ## Deployment (GitHub Pages)
 1. Create a **public** repository named `specialrate-data`.

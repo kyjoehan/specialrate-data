@@ -2,7 +2,7 @@
   "name": "specialrate-aggregates",
   "title": "SpecialRate — Korean special-rate deposit & savings aggregates",
   "description": "Anonymized, aggregated daily dataset of special/high-rate term deposits and installment savings offered by Korean banks, Saemaul Geumgo, unit Nonghyup, Shinhyup, Suhyup and Sanlim. Aggregated from official public disclosures; no institution names, product names, URLs or personal data.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "created": "2026-12-04",
   "licenses": [
     {

@@ -35,8 +35,8 @@
 ## Recommended citation
 
 ```
-SpecialRate (2026). SpecialRate — Korean special-rate deposit & savings aggregates, v1.0.0 [Data set].
-Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+SpecialRate (2026). SpecialRate — Korean special-rate deposit & savings aggregates, v1.0.1 [Data set].
+Zenodo. https://doi.org/10.5281/zenodo.24810211
 ```
 
 License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).

@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "SpecialRate — Korean special-rate deposit & savings aggregates"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-12-04
 license: CC-BY-4.0
-doi: "10.5281/zenodo.24810212"
+doi: "10.5281/zenodo.24810211"
 url: "https://special-rate.com/data/"
 authors:
   - name: "SpecialRate (special-rate.com)"
