@@ -1,0 +1,110 @@
+{
+  "name": "specialrate-aggregates",
+  "title": "SpecialRate — Korean special-rate deposit & savings aggregates",
+  "description": "Anonymized, aggregated daily dataset of special/high-rate term deposits and installment savings offered by Korean banks, Saemaul Geumgo, unit Nonghyup, Shinhyup, Suhyup and Sanlim. Aggregated from official public disclosures; no institution names, product names, URLs or personal data.",
+  "version": "1.0.0",
+  "created": "2026-12-04",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "specialrate_aggregates_v1",
+      "path": "specialrate_aggregates_v1.csv",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date"
+          },
+          {
+            "name": "collected_at",
+            "type": "string",
+            "description": "Collection batch time, KST (HH:MM)"
+          },
+          {
+            "name": "institution_group",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Banks",
+                "Saemaul Geumgo",
+                "Unit Nonghyup",
+                "Shinhyup",
+                "Suhyup",
+                "Sanlim"
+              ]
+            }
+          },
+          {
+            "name": "institution_group_ko",
+            "type": "string"
+          },
+          {
+            "name": "institution_subtype",
+            "type": "string"
+          },
+          {
+            "name": "product_type",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "term_deposit",
+                "installment_savings"
+              ]
+            }
+          },
+          {
+            "name": "term_bucket",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "0-3",
+                "3-6",
+                "6-12",
+                "12-24",
+                "24-36",
+                "36+",
+                "other",
+                "unknown"
+              ]
+            }
+          },
+          {
+            "name": "rate_bucket",
+            "type": "string"
+          },
+          {
+            "name": "products",
+            "type": "integer",
+            "constraints": {
+              "minimum": 3
+            }
+          },
+          {
+            "name": "avg_total_rate",
+            "type": "number"
+          }
+        ],
+        "primaryKey": [
+          "date",
+          "collected_at",
+          "institution_group",
+          "institution_subtype",
+          "product_type",
+          "term_bucket",
+          "rate_bucket"
+        ]
+      }
+    }
+  ]
+}
